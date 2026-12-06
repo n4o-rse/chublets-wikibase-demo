@@ -185,7 +185,7 @@ class Site(unittest.TestCase):
     def test_it_holds_the_model_and_what_the_importer_added(self) -> None:
         imported = sum(1 for r in table("entities.csv") if r["origin"] in ("open-archaeo", "wikidata", "wikidata-stub"))
         merged = len(table_at(CSV / "merges.csv"))              # a merged item is a redirect, no entity
-        self.assertEqual(len(self.site.entities), 3 + 10 + 149 + len(NEW_PROPERTIES) + 7 + imported - merged)
+        self.assertEqual(len(self.site.entities), 3 + 10 + 149 + len(NEW_PROPERTIES) + 7 + 6 + imported - merged)   # 6 = five file formats and alligator-ca (data/edits/2026-12-06-*.qs)
         self.assertEqual(len(self.site.properties), 10 + 149 + len(NEW_PROPERTIES))
 
     def test_the_kernel_properties_carry_their_wikidata_twins(self) -> None:
@@ -460,12 +460,13 @@ class Chublets(unittest.TestCase):
         pointing = [s for s in table("statements.csv") if s["value"] in named and s["subject"] not in named]
         self.assertGreaterEqual(len(pointing), 268)                           # programmed in (P123) and depends on software (P109)
 
-    def test_there_are_420_chublets_once_the_merges_are_counted(self) -> None:
+    def test_there_are_421_chublets_once_the_merges_are_counted(self) -> None:
         merged = {r["from"] for r in table("merges.csv")}
         chublets = {s["subject"] for s in table("statements.csv") if s["property"] == "P2" and s["value"] == "Q106"} - merged
-        self.assertEqual(len(chublets), 420)
+        self.assertEqual(len(chublets), 421)
         self.assertEqual(sum(1 for i in chublets if self.entities[i]["origin"] == "open-archaeo"), 414)    # 416 entries, Alligator and profileAAR are seeds
         self.assertEqual(sum(1 for i in chublets if self.entities[i]["origin"] == "wikidata"), 6)
+        self.assertEqual(sum(1 for i in chublets if self.entities[i]["origin"] == ""), 1)    # alligator-ca, made by hand on 2026-12-06 (data/edits/2026-12-06-pipe-formats.qs)
 
     def test_persons_organisations_topics_dois_licences_and_projects_are_not(self) -> None:
         by_label = {r["label_en"]: i for i, r in self.entities.items() if r["kind"] == "item"}

@@ -877,7 +877,13 @@ chbcat:items
         <https://n4o-rse.github.io/chublets-wikibase-demo/ttl/Q932.ttl#dataset>,
         <https://n4o-rse.github.io/chublets-wikibase-demo/ttl/Q933.ttl#dataset>,
         <https://n4o-rse.github.io/chublets-wikibase-demo/ttl/Q934.ttl#dataset>,
-        <https://n4o-rse.github.io/chublets-wikibase-demo/ttl/Q935.ttl#dataset> .
+        <https://n4o-rse.github.io/chublets-wikibase-demo/ttl/Q935.ttl#dataset>,
+        <https://n4o-rse.github.io/chublets-wikibase-demo/ttl/Q936.ttl#dataset>,
+        <https://n4o-rse.github.io/chublets-wikibase-demo/ttl/Q937.ttl#dataset>,
+        <https://n4o-rse.github.io/chublets-wikibase-demo/ttl/Q938.ttl#dataset>,
+        <https://n4o-rse.github.io/chublets-wikibase-demo/ttl/Q939.ttl#dataset>,
+        <https://n4o-rse.github.io/chublets-wikibase-demo/ttl/Q940.ttl#dataset>,
+        <https://n4o-rse.github.io/chublets-wikibase-demo/ttl/Q941.ttl#dataset> .
 
 chbcat:properties
     a dcat:Catalog ;
@@ -16590,6 +16596,102 @@ chbcat:wikibase-ontology
         chbdist:Q935-ttl ;
     dcat:landingPage <https://n4o-rse.github.io/chublets-wikibase-demo/Q935.html> .
 
+<https://n4o-rse.github.io/chublets-wikibase-demo/ttl/Q936.ttl#dataset>
+    a schema:Dataset,
+        dcat:Dataset ;
+    cc:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:description "file format used to store data (media type text/csv)"@en ;
+    dcterms:identifier "Q936" ;
+    dcterms:isPartOf chbcat:items ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:subject chb:Q936 ;
+    dcterms:title "comma-separated values"@en ;
+    schema:about chb:Q936 ;
+    dcat:distribution chbdist:Q936-html,
+        chbdist:Q936-json,
+        chbdist:Q936-ttl ;
+    dcat:landingPage <https://n4o-rse.github.io/chublets-wikibase-demo/Q936.html> .
+
+<https://n4o-rse.github.io/chublets-wikibase-demo/ttl/Q937.ttl#dataset>
+    a schema:Dataset,
+        dcat:Dataset ;
+    cc:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:description "format for expressing data in the RDF data model (media type text/turtle)"@en ;
+    dcterms:identifier "Q937" ;
+    dcterms:isPartOf chbcat:items ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:subject chb:Q937 ;
+    dcterms:title "Turtle"@en ;
+    schema:about chb:Q937 ;
+    dcat:distribution chbdist:Q937-html,
+        chbdist:Q937-json,
+        chbdist:Q937-ttl ;
+    dcat:landingPage <https://n4o-rse.github.io/chublets-wikibase-demo/Q937.html> .
+
+<https://n4o-rse.github.io/chublets-wikibase-demo/ttl/Q938.ttl#dataset>
+    a schema:Dataset,
+        dcat:Dataset ;
+    cc:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:description "family of markup languages for displaying content in a web browser (media type text/html)"@en ;
+    dcterms:identifier "Q938" ;
+    dcterms:isPartOf chbcat:items ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:subject chb:Q938 ;
+    dcterms:title "HTML"@en ;
+    schema:about chb:Q938 ;
+    dcat:distribution chbdist:Q938-html,
+        chbdist:Q938-json,
+        chbdist:Q938-ttl ;
+    dcat:landingPage <https://n4o-rse.github.io/chublets-wikibase-demo/Q938.html> .
+
+<https://n4o-rse.github.io/chublets-wikibase-demo/ttl/Q939.ttl#dataset>
+    a schema:Dataset,
+        dcat:Dataset ;
+    cc:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:description "declarative graph query language for the Neo4j graph database; here also the name of script files in it"@en ;
+    dcterms:identifier "Q939" ;
+    dcterms:isPartOf chbcat:items ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:subject chb:Q939 ;
+    dcterms:title "Cypher Query Language"@en ;
+    schema:about chb:Q939 ;
+    dcat:distribution chbdist:Q939-html,
+        chbdist:Q939-json,
+        chbdist:Q939-ttl ;
+    dcat:landingPage <https://n4o-rse.github.io/chublets-wikibase-demo/Q939.html> .
+
+<https://n4o-rse.github.io/chublets-wikibase-demo/ttl/Q940.ttl#dataset>
+    a schema:Dataset,
+        dcat:Dataset ;
+    cc:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:description "input file of Alligator (.agt) that alligator-ca writes from counts and dates"@en ;
+    dcterms:identifier "Q940" ;
+    dcterms:isPartOf chbcat:items ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:subject chb:Q940 ;
+    dcterms:title "Alligator file"@en ;
+    schema:about chb:Q940 ;
+    dcat:distribution chbdist:Q940-html,
+        chbdist:Q940-json,
+        chbdist:Q940-ttl ;
+    dcat:landingPage <https://n4o-rse.github.io/chublets-wikibase-demo/Q940.html> .
+
+<https://n4o-rse.github.io/chublets-wikibase-demo/ttl/Q941.ttl#dataset>
+    a schema:Dataset,
+        dcat:Dataset ;
+    cc:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:description "chublet: R workflow for the correspondence analysis that feeds Alligator (counts and dates to an Alligator file)"@en ;
+    dcterms:identifier "Q941" ;
+    dcterms:isPartOf chbcat:items ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:subject chb:Q941 ;
+    dcterms:title "alligator-ca"@en ;
+    schema:about chb:Q941 ;
+    dcat:distribution chbdist:Q941-html,
+        chbdist:Q941-json,
+        chbdist:Q941-ttl ;
+    dcat:landingPage <https://n4o-rse.github.io/chublets-wikibase-demo/Q941.html> .
+
 chbdist:P1-html
     a dcat:Distribution ;
     dcterms:format <http://publications.europa.eu/resource/authority/file-type/HTML> ;
@@ -27278,7 +27380,7 @@ chbdist:Q358-json
     dcterms:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
     dcterms:title "Q358, as archived from the Wikibase API"@en ;
-    dcat:byteSize "37265"^^xsd:nonNegativeInteger ;
+    dcat:byteSize "41249"^^xsd:nonNegativeInteger ;
     dcat:downloadURL <https://n4o-rse.github.io/chublets-wikibase-demo/json/Q358.json> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
 
@@ -27303,7 +27405,7 @@ chbdist:Q359-json
     dcterms:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
     dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
     dcterms:title "Q359, as archived from the Wikibase API"@en ;
-    dcat:byteSize "65084"^^xsd:nonNegativeInteger ;
+    dcat:byteSize "69068"^^xsd:nonNegativeInteger ;
     dcat:downloadURL <https://n4o-rse.github.io/chublets-wikibase-demo/json/Q359.json> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
 
@@ -41590,6 +41692,156 @@ chbdist:Q935-ttl
     dcat:downloadURL chbdata:Q935.ttl ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
 
+chbdist:Q936-html
+    a dcat:Distribution ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/HTML> ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:title "Q936, page"@en ;
+    dcat:accessURL <https://n4o-rse.github.io/chublets-wikibase-demo/Q936.html> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/html> .
+
+chbdist:Q936-json
+    a dcat:Distribution ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:title "Q936, as archived from the Wikibase API"@en ;
+    dcat:byteSize "1191"^^xsd:nonNegativeInteger ;
+    dcat:downloadURL <https://n4o-rse.github.io/chublets-wikibase-demo/json/Q936.json> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+chbdist:Q936-ttl
+    a dcat:Distribution ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE> ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:title "Q936, RDF in the Wikibase data model"@en ;
+    dcat:downloadURL chbdata:Q936.ttl ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+chbdist:Q937-html
+    a dcat:Distribution ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/HTML> ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:title "Q937, page"@en ;
+    dcat:accessURL <https://n4o-rse.github.io/chublets-wikibase-demo/Q937.html> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/html> .
+
+chbdist:Q937-json
+    a dcat:Distribution ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:title "Q937, as archived from the Wikibase API"@en ;
+    dcat:byteSize "1196"^^xsd:nonNegativeInteger ;
+    dcat:downloadURL <https://n4o-rse.github.io/chublets-wikibase-demo/json/Q937.json> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+chbdist:Q937-ttl
+    a dcat:Distribution ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE> ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:title "Q937, RDF in the Wikibase data model"@en ;
+    dcat:downloadURL chbdata:Q937.ttl ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+chbdist:Q938-html
+    a dcat:Distribution ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/HTML> ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:title "Q938, page"@en ;
+    dcat:accessURL <https://n4o-rse.github.io/chublets-wikibase-demo/Q938.html> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/html> .
+
+chbdist:Q938-json
+    a dcat:Distribution ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:title "Q938, as archived from the Wikibase API"@en ;
+    dcat:byteSize "1208"^^xsd:nonNegativeInteger ;
+    dcat:downloadURL <https://n4o-rse.github.io/chublets-wikibase-demo/json/Q938.json> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+chbdist:Q938-ttl
+    a dcat:Distribution ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE> ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:title "Q938, RDF in the Wikibase data model"@en ;
+    dcat:downloadURL chbdata:Q938.ttl ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+chbdist:Q939-html
+    a dcat:Distribution ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/HTML> ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:title "Q939, page"@en ;
+    dcat:accessURL <https://n4o-rse.github.io/chublets-wikibase-demo/Q939.html> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/html> .
+
+chbdist:Q939-json
+    a dcat:Distribution ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:title "Q939, as archived from the Wikibase API"@en ;
+    dcat:byteSize "1243"^^xsd:nonNegativeInteger ;
+    dcat:downloadURL <https://n4o-rse.github.io/chublets-wikibase-demo/json/Q939.json> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+chbdist:Q939-ttl
+    a dcat:Distribution ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE> ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:title "Q939, RDF in the Wikibase data model"@en ;
+    dcat:downloadURL chbdata:Q939.ttl ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+chbdist:Q940-html
+    a dcat:Distribution ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/HTML> ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:title "Q940, page"@en ;
+    dcat:accessURL <https://n4o-rse.github.io/chublets-wikibase-demo/Q940.html> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/html> .
+
+chbdist:Q940-json
+    a dcat:Distribution ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:title "Q940, as archived from the Wikibase API"@en ;
+    dcat:byteSize "833"^^xsd:nonNegativeInteger ;
+    dcat:downloadURL <https://n4o-rse.github.io/chublets-wikibase-demo/json/Q940.json> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+chbdist:Q940-ttl
+    a dcat:Distribution ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE> ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:title "Q940, RDF in the Wikibase data model"@en ;
+    dcat:downloadURL chbdata:Q940.ttl ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
+chbdist:Q941-html
+    a dcat:Distribution ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/HTML> ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:title "Q941, page"@en ;
+    dcat:accessURL <https://n4o-rse.github.io/chublets-wikibase-demo/Q941.html> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/html> .
+
+chbdist:Q941-json
+    a dcat:Distribution ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:title "Q941, as archived from the Wikibase API"@en ;
+    dcat:byteSize "5716"^^xsd:nonNegativeInteger ;
+    dcat:downloadURL <https://n4o-rse.github.io/chublets-wikibase-demo/json/Q941.json> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/json> .
+
+chbdist:Q941-ttl
+    a dcat:Distribution ;
+    dcterms:format <http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE> ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:title "Q941, RDF in the Wikibase data model"@en ;
+    dcat:downloadURL chbdata:Q941.ttl ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+
 chbdist:export
     a dcat:Distribution ;
     dcterms:format <http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE> ;
@@ -47188,7 +47440,7 @@ chb:Q358
     schema:name "Academic Meta Tool (AMT)"@de,
         "Academic Meta Tool (AMT)"@en ;
     wikibase:identifiers "1"^^xsd:integer ;
-    wikibase:statements "18"^^xsd:integer ;
+    wikibase:statements "22"^^xsd:integer ;
     rdfs:label "Academic Meta Tool (AMT)"@de,
         "Academic Meta Tool (AMT)"@en ;
     owl:sameAs <https://chublets-wikibase.de/entity/Q810> ;
@@ -47212,6 +47464,10 @@ chb:Q358
     chbp:P125 chbs:Q358-462CBDCE-9F0A-5DDD-80AE-2B38CA110571,
         chbs:Q358-C5C333DC-3001-5F8A-BF96-DE9AE1AF32CD ;
     chbp:P137 chbs:Q358-DE043553-5D3A-5759-B455-A08A8B49A0A1 ;
+    chbp:P145 chbs:Q358-761D283A-6C0A-56BF-824B-0FDC0BDE80F4 ;
+    chbp:P154 chbs:Q358-43F2CAC2-309F-5EAE-B819-8E2CD5E7137D,
+        chbs:Q358-96FABEC7-F656-5E3C-9E64-3A90CCE571B6,
+        chbs:Q358-5879578B-89A4-5EE2-8E8B-501484F43B17 ;
     chbp:P204 chbs:Q358-4C37A76B-5CD0-5C4B-89EC-5AD404470F72,
         chbs:Q358-BC7FFFD8-C8F1-5701-B515-49F8CDF21B54 ;
     chbt:P2 chb:Q100,
@@ -47230,6 +47486,10 @@ chb:Q358
     chbt:P125 <https://github.com/alpaca-fair-framework/amt-engine>,
         <https://github.com/alpaca-fair-framework/amt-runner> ;
     chbt:P137 "2017-01-01T00:00:00Z"^^xsd:dateTime ;
+    chbt:P145 chb:Q937 ;
+    chbt:P154 chb:Q937,
+        chb:Q938,
+        chb:Q939 ;
     chbt:P204 <http://commons.wikimedia.org/wiki/Special:FilePath/AMT%20Quadtruple.png>,
         <http://commons.wikimedia.org/wiki/Special:FilePath/AMT%20RoleChainAxiom.png> .
 
@@ -47240,7 +47500,7 @@ chb:Q359
     schema:name "Alligator - Allen Transformator"@de,
         "Alligator - Allen Transformer"@en ;
     wikibase:identifiers "1"^^xsd:integer ;
-    wikibase:statements "28"^^xsd:integer ;
+    wikibase:statements "32"^^xsd:integer ;
     rdfs:label "Alligator - Allen Transformator"@de,
         "Alligator - Allen Transformer"@en ;
     owl:sameAs <https://chublets-wikibase.de/entity/Q811> ;
@@ -47272,9 +47532,13 @@ chb:Q359
     chbp:P125 chbs:Q359-7F16742A-A072-53FD-9477-D6A04EF0CBA3,
         chbs:Q359-DBA82D8F-2927-5CBA-82E4-A8CF874BCA55,
         chbs:Q359-E13D21F5-CD5A-56FE-87AA-181CC87B0C7C ;
+    chbp:P145 chbs:Q359-49E99AC6-BBC6-5DFE-B26F-B3439845D82A ;
     chbp:P148 chbs:Q359-4BEC5151-FB8B-5010-9EA9-16ECD1802F28,
         chbs:Q359-AC0E33A2-2D88-533F-98B4-1094B40E6664,
         chbs:Q359-EFF15EB9-DC41-5F35-8C6B-FE9F582EE1D2 ;
+    chbp:P154 chbs:Q359-8EBA646B-A547-57C5-9FA2-A8CF5946855F,
+        chbs:Q359-028C70C5-171F-5CAC-BD61-52CCEEF217F5,
+        chbs:Q359-CA3B3C76-3A5B-586D-9857-AD508B2A006F ;
     chbt:P2 chb:Q100,
         chb:Q102,
         chb:Q105,
@@ -47300,7 +47564,11 @@ chb:Q359
     chbt:P125 <https://github.com/RGZM/alligator>,
         <https://github.com/leiza-rse/alligator>,
         <https://github.com/n4o-rse/alligator-py> ;
-    chbt:P148 "1.1" .
+    chbt:P145 chb:Q940 ;
+    chbt:P148 "1.1" ;
+    chbt:P154 chb:Q936,
+        chb:Q937,
+        chb:Q939 .
 
 chb:Q360
     a wikibase:Item ;
@@ -62377,6 +62645,92 @@ chb:Q935
         "Lasse Mempel-Länger"@en ;
     chbp:P4 chbs:Q935-B1A006F2-1BC6-535D-893E-CD9DB2D730E7 ;
     chbt:P4 "Q125400678" .
+
+chb:Q936
+    a wikibase:Item ;
+    schema:description "file format used to store data (media type text/csv)"@en ;
+    schema:name "comma-separated values"@en ;
+    wikibase:identifiers "1"^^xsd:integer ;
+    wikibase:statements "2"^^xsd:integer ;
+    rdfs:label "comma-separated values"@en ;
+    skos:prefLabel "comma-separated values"@en ;
+    chbp:P2 chbs:Q936-DCD8D13D-41FC-5ECE-B48D-05D8A794A364 ;
+    chbp:P4 chbs:Q936-9E272DD9-A11D-5948-8B63-4D210CF35A2D ;
+    chbt:P2 chb:Q3 ;
+    chbt:P4 "Q935809" .
+
+chb:Q937
+    a wikibase:Item ;
+    schema:description "format for expressing data in the RDF data model (media type text/turtle)"@en ;
+    schema:name "Turtle"@en ;
+    wikibase:identifiers "1"^^xsd:integer ;
+    wikibase:statements "2"^^xsd:integer ;
+    rdfs:label "Turtle"@en ;
+    skos:prefLabel "Turtle"@en ;
+    chbp:P2 chbs:Q937-75BFD4F7-BA5D-5C04-8D53-BBDE35939200 ;
+    chbp:P4 chbs:Q937-1B3018B8-2563-52AD-BC90-95CD8FC4F93E ;
+    chbt:P2 chb:Q3 ;
+    chbt:P4 "Q114409" .
+
+chb:Q938
+    a wikibase:Item ;
+    schema:description "family of markup languages for displaying content in a web browser (media type text/html)"@en ;
+    schema:name "HTML"@en ;
+    wikibase:identifiers "1"^^xsd:integer ;
+    wikibase:statements "2"^^xsd:integer ;
+    rdfs:label "HTML"@en ;
+    skos:prefLabel "HTML"@en ;
+    chbp:P2 chbs:Q938-83515A49-EF4E-5958-A10B-6ED4656E06B9 ;
+    chbp:P4 chbs:Q938-F28D4B6E-68FA-57CC-BD30-145905A3B927 ;
+    chbt:P2 chb:Q3 ;
+    chbt:P4 "Q8811" .
+
+chb:Q939
+    a wikibase:Item ;
+    schema:description "declarative graph query language for the Neo4j graph database; here also the name of script files in it"@en ;
+    schema:name "Cypher Query Language"@en ;
+    wikibase:identifiers "1"^^xsd:integer ;
+    wikibase:statements "2"^^xsd:integer ;
+    rdfs:label "Cypher Query Language"@en ;
+    skos:prefLabel "Cypher Query Language"@en ;
+    chbp:P2 chbs:Q939-8990B9CD-06D2-5D16-A3CD-BA382A18EB77 ;
+    chbp:P4 chbs:Q939-920F8ADC-FDAE-50F7-8E1F-ED581E936115 ;
+    chbt:P2 chb:Q3 ;
+    chbt:P4 "Q16834355" .
+
+chb:Q940
+    a wikibase:Item ;
+    schema:description "input file of Alligator (.agt) that alligator-ca writes from counts and dates"@en ;
+    schema:name "Alligator file"@en ;
+    wikibase:identifiers "0"^^xsd:integer ;
+    wikibase:statements "1"^^xsd:integer ;
+    rdfs:label "Alligator file"@en ;
+    skos:prefLabel "Alligator file"@en ;
+    chbp:P2 chbs:Q940-C52F0FBE-D2E8-5ED2-81EC-C88E4C3CDA68 ;
+    chbt:P2 chb:Q3 .
+
+chb:Q941
+    a wikibase:Item ;
+    schema:description "chublet: R workflow for the correspondence analysis that feeds Alligator (counts and dates to an Alligator file)"@en ;
+    schema:name "alligator-ca"@en ;
+    wikibase:identifiers "0"^^xsd:integer ;
+    wikibase:statements "7"^^xsd:integer ;
+    rdfs:label "alligator-ca"@en ;
+    skos:prefLabel "alligator-ca"@en ;
+    chbp:P2 chbs:Q941-6E4DD53E-8BFE-5402-BDCF-B5D714E1590F ;
+    chbp:P118 chbs:Q941-3F82FCE6-E993-5B19-B002-2E8DCF4602A7 ;
+    chbp:P122 chbs:Q941-0A08135D-D9B2-5F08-B64F-099BDD1A4A1D ;
+    chbp:P123 chbs:Q941-778A0696-C382-5A39-AD6B-A05ED9128CB3 ;
+    chbp:P125 chbs:Q941-432C7CED-6539-54D0-955D-D9505F1A1D9A ;
+    chbp:P145 chbs:Q941-68C3162C-8659-5C7C-BC95-9D9C8CBE21F6 ;
+    chbp:P154 chbs:Q941-3310605A-EA28-5A7F-A09E-9AB9D18A80D0 ;
+    chbt:P2 chb:Q106 ;
+    chbt:P118 chb:Q108 ;
+    chbt:P122 chb:Q109 ;
+    chbt:P123 chb:Q111 ;
+    chbt:P125 <https://github.com/leiza-rse/alligator-ca> ;
+    chbt:P145 chb:Q936 ;
+    chbt:P154 chb:Q940 .
 
 chb:P1
     a wikibase:Property ;
@@ -82542,6 +82896,13 @@ chbs:Q358-27BC3B11-2B2F-5AFF-A3E0-AC7DB74C3934
     prov:wasDerivedFrom chbref:6536936bb024b24f990451bfed4a269c69a4a63f ;
     chbps:P113 chb:Q367 .
 
+chbs:Q358-43F2CAC2-309F-5EAE-B819-8E2CD5E7137D
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    prov:wasDerivedFrom chbref:e1567950dbd81fe4481cd8f79973cb23f67e3458 ;
+    chbps:P154 chb:Q937 .
+
 chbs:Q358-44AC366F-3755-599D-88ED-BE877CF57F49
     a wikibase:BestRank,
         wikibase:Statement ;
@@ -82556,6 +82917,13 @@ chbs:Q358-73E89E6A-9815-543E-9EEA-CA7060399673
     prov:wasDerivedFrom chbref:6536936bb024b24f990451bfed4a269c69a4a63f ;
     chbps:P2 chb:Q106 .
 
+chbs:Q358-96FABEC7-F656-5E3C-9E64-3A90CCE571B6
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    prov:wasDerivedFrom chbref:e1567950dbd81fe4481cd8f79973cb23f67e3458 ;
+    chbps:P154 chb:Q939 .
+
 chbs:Q358-462CBDCE-9F0A-5DDD-80AE-2B38CA110571
     a wikibase:BestRank,
         wikibase:Statement ;
@@ -82565,12 +82933,26 @@ chbs:Q358-462CBDCE-9F0A-5DDD-80AE-2B38CA110571
     chbpq:P248 chb:Q363 ;
     chbps:P125 <https://github.com/alpaca-fair-framework/amt-engine> .
 
+chbs:Q358-761D283A-6C0A-56BF-824B-0FDC0BDE80F4
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    prov:wasDerivedFrom chbref:e1567950dbd81fe4481cd8f79973cb23f67e3458 ;
+    chbps:P145 chb:Q937 .
+
 chbs:Q358-6630B41F-9232-524C-A468-CDB70D0F140F
     a wikibase:BestRank,
         wikibase:Statement ;
     wikibase:rank wikibase:NormalRank ;
     prov:wasDerivedFrom chbref:6536936bb024b24f990451bfed4a269c69a4a63f ;
     chbps:P113 chb:Q368 .
+
+chbs:Q358-5879578B-89A4-5EE2-8E8B-501484F43B17
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    prov:wasDerivedFrom chbref:e1567950dbd81fe4481cd8f79973cb23f67e3458 ;
+    chbps:P154 chb:Q938 .
 
 chbs:Q358-B61C5573-747E-5EA8-BDEE-D18D9B5CE81C
     a wikibase:BestRank,
@@ -82662,6 +83044,13 @@ chbs:Q359-7F16742A-A072-53FD-9477-D6A04EF0CBA3
     chbpqv:P104 chbv:10f3056cdd6121367440c10670dee56a ;
     chbps:P125 <https://github.com/leiza-rse/alligator> .
 
+chbs:Q359-8EBA646B-A547-57C5-9FA2-A8CF5946855F
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    prov:wasDerivedFrom chbref:e1567950dbd81fe4481cd8f79973cb23f67e3458 ;
+    chbps:P154 chb:Q939 .
+
 chbs:Q359-9F6AF8E5-F559-5419-A57D-1C905AB6FFD4
     a wikibase:BestRank,
         wikibase:Statement ;
@@ -82692,6 +83081,20 @@ chbs:Q359-26CFC54E-82C3-5B79-8B16-F03B6DA92419
         chbref:cc2605b1f4b95dbf214854dd9c49f5ee8785d641 ;
     chbpq:P106 chb:Q110 ;
     chbps:P116 "alligator" .
+
+chbs:Q359-028C70C5-171F-5CAC-BD61-52CCEEF217F5
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    prov:wasDerivedFrom chbref:e1567950dbd81fe4481cd8f79973cb23f67e3458 ;
+    chbps:P154 chb:Q937 .
+
+chbs:Q359-49E99AC6-BBC6-5DFE-B26F-B3439845D82A
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    prov:wasDerivedFrom chbref:e1567950dbd81fe4481cd8f79973cb23f67e3458 ;
+    chbps:P145 chb:Q940 .
 
 chbs:Q359-54ABD82A-3518-5A93-BEF9-A7B3ADB252BA
     a wikibase:BestRank,
@@ -82784,6 +83187,13 @@ chbs:Q359-C9CDA853-8E54-5BEF-A25E-3A8160ACF89F
     prov:wasDerivedFrom chbref:cc2605b1f4b95dbf214854dd9c49f5ee8785d641 ;
     chbpq:P146 "1" ;
     chbps:P113 chb:Q365 .
+
+chbs:Q359-CA3B3C76-3A5B-586D-9857-AD508B2A006F
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    prov:wasDerivedFrom chbref:e1567950dbd81fe4481cd8f79973cb23f67e3458 ;
+    chbps:P154 chb:Q936 .
 
 chbs:Q359-D26A3F06-490C-5193-8F73-0DB010501CA9
     a wikibase:BestRank,
@@ -117659,6 +118069,106 @@ chbs:Q935-B1A006F2-1BC6-535D-893E-CD9DB2D730E7
     prov:wasDerivedFrom chbref:621d8c230dc4e9dc3012bea2a442d27c2568f4f5 ;
     chbps:P4 "Q125400678" .
 
+chbs:Q936-9E272DD9-A11D-5948-8B63-4D210CF35A2D
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    chbps:P4 "Q935809" .
+
+chbs:Q936-DCD8D13D-41FC-5ECE-B48D-05D8A794A364
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    chbps:P2 chb:Q3 .
+
+chbs:Q937-1B3018B8-2563-52AD-BC90-95CD8FC4F93E
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    chbps:P4 "Q114409" .
+
+chbs:Q937-75BFD4F7-BA5D-5C04-8D53-BBDE35939200
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    chbps:P2 chb:Q3 .
+
+chbs:Q938-83515A49-EF4E-5958-A10B-6ED4656E06B9
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    chbps:P2 chb:Q3 .
+
+chbs:Q938-F28D4B6E-68FA-57CC-BD30-145905A3B927
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    chbps:P4 "Q8811" .
+
+chbs:Q939-920F8ADC-FDAE-50F7-8E1F-ED581E936115
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    chbps:P4 "Q16834355" .
+
+chbs:Q939-8990B9CD-06D2-5D16-A3CD-BA382A18EB77
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    chbps:P2 chb:Q3 .
+
+chbs:Q940-C52F0FBE-D2E8-5ED2-81EC-C88E4C3CDA68
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    chbps:P2 chb:Q3 .
+
+chbs:Q941-0A08135D-D9B2-5F08-B64F-099BDD1A4A1D
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    chbps:P122 chb:Q109 .
+
+chbs:Q941-3F82FCE6-E993-5B19-B002-2E8DCF4602A7
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    chbps:P118 chb:Q108 .
+
+chbs:Q941-6E4DD53E-8BFE-5402-BDCF-B5D714E1590F
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    chbps:P2 chb:Q106 .
+
+chbs:Q941-68C3162C-8659-5C7C-BC95-9D9C8CBE21F6
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    prov:wasDerivedFrom chbref:e1567950dbd81fe4481cd8f79973cb23f67e3458 ;
+    chbps:P145 chb:Q936 .
+
+chbs:Q941-432C7CED-6539-54D0-955D-D9505F1A1D9A
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    chbpq:P126 chb:Q114 ;
+    chbpq:P248 chb:Q363 ;
+    chbps:P125 <https://github.com/leiza-rse/alligator-ca> .
+
+chbs:Q941-778A0696-C382-5A39-AD6B-A05ED9128CB3
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    chbps:P123 chb:Q111 .
+
+chbs:Q941-3310605A-EA28-5A7F-A09E-9AB9D18A80D0
+    a wikibase:BestRank,
+        wikibase:Statement ;
+    wikibase:rank wikibase:NormalRank ;
+    prov:wasDerivedFrom chbref:e1567950dbd81fe4481cd8f79973cb23f67e3458 ;
+    chbps:P154 chb:Q940 .
+
 chbref:0a2ac66b2564b56ff0ed9bf550a345baf7ad2aac
     a wikibase:Reference ;
     chbpr:P6 <https://open-archaeo.info/post/postaar/> .
@@ -120048,6 +120558,10 @@ chbref:e20227f775f2e9666782381e5649736d85469ac3
 chbref:e294052bd47b53d6e5f964846748d24271b6ad63
     a wikibase:Reference ;
     chbpr:P6 <https://www.wikidata.org/wiki/Q88865971> .
+
+chbref:e1567950dbd81fe4481cd8f79973cb23f67e3458
+    a wikibase:Reference ;
+    chbpr:P6 <https://w3id.org/linkedpipes/pipe/alligator> .
 
 chbref:e76701603e8d96ce6cfde5a9e4879f953e623060
     a wikibase:Reference ;
@@ -129173,6 +129687,9 @@ chb:Q933
         chb:Q105,
         chb:Q106,
         chb:Q378 .
+
+chb:Q941
+    a chb:Q106 .
 
 crmdig:D1_Digital_Object
     rdfs:subClassOf crm:E73_Information_Object .

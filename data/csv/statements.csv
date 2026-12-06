@@ -1566,6 +1566,10 @@ Q358-P123-wd2,Q358,P123,Q371,,wikidata
 Q358-P125-qsacae29cfl6,Q358,P125,https://github.com/alpaca-fair-framework/amt-engine,,
 Q358-P125-qsacae29cfl7,Q358,P125,https://github.com/alpaca-fair-framework/amt-runner,,
 Q358-P137-qs555e8d3dl3,Q358,P137,2017,,
+Q358-P145-qs0954c587l3,Q358,P145,Q937,,
+Q358-P154-qsd6fcac89l12,Q358,P154,Q937,,
+Q358-P154-qsd6fcac89l13,Q358,P154,Q939,,
+Q358-P154-qsd6fcac89l14,Q358,P154,Q938,,
 Q358-P204-wd1,Q358,P204,AMT Quadtruple.png,,wikidata
 Q358-P204-wd2,Q358,P204,AMT RoleChainAxiom.png,,wikidata
 Q359-P2-wd1,Q359,P2,Q100,,wikidata
@@ -1585,9 +1589,13 @@ Q359-P122-wd1,Q359,P122,Q110,,wikidata
 Q359-P122-wd2,Q359,P122,Q109,,wikidata
 Q359-P125-wd1,Q359,P125,https://github.com/RGZM/alligator,,wikidata
 Q359-P125-qs72863b6fl7,Q359,P125,https://github.com/n4o-rse/alligator-py,,
+Q359-P145-qsd6fcac89l6,Q359,P145,Q940,,
 Q359-P148-wd1,Q359,P148,0.1,,wikidata
 Q359-P148-wd2,Q359,P148,1.0,,wikidata
 Q359-P148-wd3,Q359,P148,1.1,preferred,wikidata
+Q359-P154-qsd6fcac89l7,Q359,P154,Q937,,
+Q359-P154-qsd6fcac89l8,Q359,P154,Q939,,
+Q359-P154-qsd6fcac89l9,Q359,P154,Q936,,
 Q360-P2-wd1,Q360,P2,Q100,,wikidata
 Q360-P2-wd2,Q360,P2,Q372,,wikidata
 Q360-P2-wd3,Q360,P2,Q378,,wikidata
@@ -6349,6 +6357,22 @@ Q933-P148-wd1,Q933,P148,0.1-alpha,,wikidata
 Q933-P247-wd1,Q933,P247,en:QSKOS Plugin - Semantic Annotation for QGIS,,wikidata
 Q934-P4-wd1,Q934,P4,Q10513450,,wikidata-stub
 Q935-P4-wd1,Q935,P4,Q125400678,,wikidata-stub
+,Q936,P2,Q3,,
+,Q936,P4,Q935809,,
+,Q937,P2,Q3,,
+,Q937,P4,Q114409,,
+,Q938,P2,Q3,,
+,Q938,P4,Q8811,,
+,Q939,P2,Q3,,
+,Q939,P4,Q16834355,,
+,Q940,P2,Q3,,
+,Q941,P2,Q106,,
+,Q941,P118,Q108,,
+,Q941,P122,Q109,,
+,Q941,P123,Q111,,
+Q941-P125-qsd6fcac89l22,Q941,P125,https://github.com/leiza-rse/alligator-ca,,
+Q941-P145-qsd6fcac89l24,Q941,P145,Q936,,
+Q941-P154-qsd6fcac89l25,Q941,P154,Q940,,
 ,P100,P5,https://www.wikidata.org/entity/$1,,starter-pack
 ,P100,P9,Q2,,
 ,P101,P5,https://codemeta.github.io/terms/$1,,starter-pack

@@ -169,7 +169,7 @@ page of the tool on open-archaeo as reference, as the 47 from open-archaeo have 
 
 ## Chublets and the class hierarchy
 
-Only research software is an instance of chublet (Q106): the open-archaeo entries and the Wikidata seeds from their importers, 420 in all
+Only research software is an instance of chublet (Q106): the open-archaeo entries and the Wikidata seeds from their importers, 421 in all
 (416 entries and 6 seeds, with Alligator and profileAAR counted once). The host programs (QGIS, ArcGIS, Blender, ...), the programming
 languages (R, Python, ...) and the platforms Git and GitHub are items of the model, because other items point at them, but no chublets
 (decision of 2026-11-02). Until then they were: `data/edits/2026-10-23-chublets-everywhere.qs` had made them chublets by hand, and
